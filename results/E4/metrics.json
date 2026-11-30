@@ -1,0 +1,24 @@
+{
+  "name": "E4",
+  "best_epoch": 8,
+  "epochs_run": 10,
+  "train_acc": 1.0,
+  "val_acc": 0.8164983164983165,
+  "train_f1": 1.0,
+  "val_f1": 0.8170522253540847,
+  "train_loss": 0.002789774696204735,
+  "val_loss": 0.6309468168702591,
+  "seconds": 289.37243008613586,
+  "params": 23518277,
+  "n_val": 594,
+  "config": {
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "batch_size": 32,
+    "epochs": 10,
+    "patience": 5,
+    "seed": 42,
+    "loss": "CrossEntropy",
+    "arch": "ResNet-50 ImageNet"
+  }
+}

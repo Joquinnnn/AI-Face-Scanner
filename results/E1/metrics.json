@@ -1,0 +1,23 @@
+{
+  "name": "E1",
+  "best_epoch": 8,
+  "epochs_run": 10,
+  "train_acc": 0.32857567647933394,
+  "val_acc": 0.35185185185185186,
+  "train_f1": 0.28657808864063694,
+  "val_f1": 0.3033263928799113,
+  "train_loss": 1.5265665038015528,
+  "val_loss": 1.5207855709474094,
+  "seconds": 149.1239790916443,
+  "params": 390181,
+  "n_val": 594,
+  "config": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 32,
+    "epochs": 10,
+    "patience": 5,
+    "seed": 42,
+    "loss": "CrossEntropy"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "E2",
+  "best_epoch": 10,
+  "epochs_run": 10,
+  "train_acc": 0.3936961046684508,
+  "val_acc": 0.39730639730639733,
+  "train_f1": 0.3875917423541736,
+  "val_f1": 0.39424123552610907,
+  "train_loss": 1.4390824466385446,
+  "val_loss": 1.4519562315860581,
+  "seconds": 82.60623502731323,
+  "params": 390181,
+  "n_val": 594,
+  "config": {
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "batch_size": 32,
+    "epochs": 10,
+    "patience": 5,
+    "seed": 42,
+    "loss": "CrossEntropy",
+    "arch": "A0"
+  }
+}

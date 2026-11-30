@@ -1,0 +1,7 @@
+label,train,val,test
+Heart,678,120,200
+Oblong,670,118,200
+Oval,674,119,200
+Round,670,118,200
+Square,671,119,200
+Total,3363,594,1000

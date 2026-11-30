@@ -1,0 +1,11 @@
+.venv/
+data/raw/
+*.zip
+*.npy
+*.pt
+results/run1_backup/
+results/samples.png
+results/near_duplicate_check.png
+report/
+.ipynb_checkpoints/
+__pycache__/

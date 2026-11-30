@@ -1,0 +1,44 @@
+path,reason
+data/raw/FaceShape Dataset/training_set/Heart/heart (545).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Heart/heart (633).jpg,file rusak
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (153).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (229).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (270).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (283).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (464).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (616).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (639).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (718).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (744).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (800).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (980).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oblong/oblong (99).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oval/oval (584).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oval/oval (669).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Oval/oval (721).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oval/oval (739).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Oval/oval (749).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Oval/oval (751).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Oval/oval (920).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Round/round (218).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Round/round (419).jpg,"kembar, label bertentangan"
+data/raw/FaceShape Dataset/training_set/Round/round (537).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Round/round (566).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Round/round (615).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Round/round (619).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Round/round (650).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Round/round (672).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Round/round (677).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Round/round (716).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Round/round (832).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Round/round (969).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Square/square (263).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Square/square (351).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Square/square (632).jpg,"kembar, label bertentangan"
+data/raw/FaceShape Dataset/training_set/Square/square (644).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Square/square (650).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Square/square (667).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Square/square (691).jpg,kembar dengan test
+data/raw/FaceShape Dataset/training_set/Square/square (84).jpg,file rusak
+data/raw/FaceShape Dataset/training_set/Square/square (932).jpg,kembar dalam train
+data/raw/FaceShape Dataset/training_set/Square/square (952).jpg,kembar dalam train

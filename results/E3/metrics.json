@@ -1,0 +1,24 @@
+{
+  "name": "E3",
+  "best_epoch": 10,
+  "epochs_run": 10,
+  "train_acc": 0.43027059173357124,
+  "val_acc": 0.3164983164983165,
+  "train_f1": 0.39705959152665404,
+  "val_f1": 0.2965627437490929,
+  "train_loss": 1.3544016024239036,
+  "val_loss": 1.522596987811002,
+  "seconds": 282.874306678772,
+  "params": 23518277,
+  "n_val": 594,
+  "config": {
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "batch_size": 32,
+    "epochs": 10,
+    "patience": 5,
+    "seed": 42,
+    "loss": "CrossEntropy",
+    "arch": "ResNet-50 dari nol"
+  }
+}
